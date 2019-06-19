@@ -9,13 +9,13 @@
 ### Requirement
 * Docker Image: 
     * khgoh/patroni-pg10, will auto download from hub.docker.com
-* [Files](https://github.com/khgoh99/Server-Setup/tree/master/Postgresql-Patroni):
-    * docker-stack.yml
-    * etcd.env
-    * patroni.env  >  patroni.env allow user to define the postgres db login and password. 
+* Getting Setup file from Repository,
+
+        git clone Justio-Cluster-Server
+        cd Justio-Cluster-Server/Postgresql-Patroni
 
 * Docker Swarm Server:
-    * 2 unit of Ubuntu 18.04LTS VPS install with Docker Swarm server, please refer [here](https://github.com/khgoh99/Server-Setup/wiki/Docker-Setup) for installation instruction
+    * 2 unit of Ubuntu 18.04LTS VPS install with Docker Swarm server, please refer [here](https://github.com/khgoh99/Doc/wiki/Docker-Setup) for installation instruction
         * Server 1 : Hostname manager
         * Server 2 : Hostname Webnode1
     * Both of the server IP must be static to prevent Docker from losing sync.
@@ -34,20 +34,7 @@
 
         chown -R 999:999 /data
 	
-### Getting the required file
-* in the home directory, /home/ubuntu, 
-
-        mkdir pgcluster
-
-        cd pgcluster
-
-* download the setup script
-
-        wget https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Postgresql-Patroni/docker-stack.yml \
-        https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Postgresql-Patroni/etcd.env \
-        https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Postgresql-Patroni/patroni.env \
-        https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Postgresql-Patroni/docker-stack.yml
-
+### Prepare the configuration file and startup
 * change the login username/password in patroni.env
 
         nano patroni.env
