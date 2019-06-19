@@ -9,9 +9,9 @@ Getting Setup file from Repository,
 
 # Setup PgAdmin
 1. Change the setting in pgadmin4.yml which include
-* PgAdmin email address for login username
-* Login password
-* the PgAdmin full hostname
+    * PgAdmin email address as login username
+    * Login password
+    * the PgAdmin full hostname
 
 2. Create the directory and label by running,
 
