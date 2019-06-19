@@ -1,33 +1,22 @@
 # Background
 Create 2 Tomcat Docker instance running behind Traefik reverse proxy server and load balancing each other thus providing HA.
-Setup the Docker Swarm Server according to {this](https://github.com/khgoh99/Server-Setup/wiki/Setting-Up-Docker-Swarm-Cluster).
+Setup the Docker Swarm Server according to [this](https://github.com/khgoh99/Doc/wiki/Setting-Up-Docker-Swarm-Cluster).
 
 The system require to install unzip,
 
          apt-get install unzip
 
+Getting Setup file from Repository,
+
+        git clone Justio-Cluster-Server
+        cd Justio-Cluster-Server/Tomcat-Docker-Swarm
 
 # Setup Steps
-1. Download yml script file
+1. Login to the Docker Node that will be running Tomcat Container, create the directory to keep the tomcat app/web pages
 
-        wget https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Tomcat%20Docker%20Swarm/tomcat-stack.yml
+        chmod +x tomcatsetup.sh && ./tomcatsetup.sh
 
-2. Download testing pages tomcat wal file
-
-        wget https://github.com/khgoh99/Server-Setup/raw/master/Tomcat%20Docker%20Swarm/helloworld.war
-        wget https://github.com/khgoh99/Server-Setup/raw/master/Tomcat%20Docker%20Swarm/sample.war
-
-
-4. We will need to add the label on each Docker Node that going to host the Tomcat Container since the Container require a persistence volume to keep the Wal file.
-
-        export NODE_ID=$(docker info -f '{{.Swarm.NodeID}}')
-        docker node update --label-add tomcat.tomcat-data=true $NODE_ID
-
-5. Create the directory to keep the tomcat app/web pages
-
-        mkdir -p /opt/data/tomcat/root
-
-6. Unzip the testing page into the web folder for both of the server (manager and webnode1)
+2. Unzip the testing page into the web folder for all the server that will be running the tomcat container
 
         unzip helloworld.war -d /opt/data/tomcat/root
 
@@ -41,7 +30,7 @@ The system require to install unzip,
 
     The tomcat server do not require to restart the you need to update the web content, tomcat will just serve the latest updated web pages in the root directory.
 
-7. Deploy the Tomcat in Docker Swarm
+3. Deploy the Tomcat in Docker Swarm
 
         docker stack deploy -c tomcat-stack.yml tomcat
 
