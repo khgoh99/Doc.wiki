@@ -13,19 +13,18 @@ Create the overlay network that will be shared with Traefik and the containers t
 
         docker network create --driver=overlay traefik-public
 
+Getting Setup file from Repository,
+
+        git clone Justio-Cluster-Server
+        cd Justio-Cluster-Server/Dockerswarm.rock
 
 # Setup Traefik-Consul
-1. Download script below,
-
-        wget https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Dockerswarm.rock/config-traefik.sh \
-             https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Dockerswarm.rock/traefik.yml
-
-2. Modify the setting and execute the script to export the setting
+1. Modify the setting and execute the script to export the setting
  
         nano config-traefik.sh
         . config-traefik.sh
 
-3. Deploy the traefik-consul
+2. Deploy the traefik-consul
 
         docker stack deploy -c traefik.yml traefik-consul
 
@@ -33,17 +32,12 @@ Create the overlay network that will be shared with Traefik and the containers t
 
 # Setup Portainer Docker Manager UI
  
-1. Download script below,
-
-        wget https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Dockerswarm.rock/config-portainer.sh \
-             https://raw.githubusercontent.com/khgoh99/Server-Setup/master/Dockerswarm.rock/portainer.yml
-
-2. Modify the setting and execute the script to export the setting
+1. Modify the setting and execute the script to export the setting
  
         nano config-portainer.sh
         . config-portainer.sh
 
-3. Deploy the Portainer
+2. Deploy the Portainer
 
         docker stack deploy -c portainer.yml portainer
 
