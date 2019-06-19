@@ -14,9 +14,9 @@ Set the server hostname using command
 With the proper hostname, docker will list all the node with their hostname
 
 ## Docker Installation Step
-1.  Download the [docker-install.sh](https://github.com/khgoh99/Server-Setup/blob/master/docker-install.sh) script and with wget, and execute it.
+1.  Download the [docker-install.sh](https://github.com/khgoh99/Doc/blob/master/docker-install.sh) script and with wget, and execute it.
 
-        wget https://raw.githubusercontent.com/khgoh99/Server-Setup/master/docker-install.sh &&\
+        wget https://raw.githubusercontent.com/khgoh99/Doc/master/docker-install.sh &&\
         chmod +x docker-install.sh &&\
         ./docker-install.sh
 
