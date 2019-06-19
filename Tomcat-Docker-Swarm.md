@@ -34,3 +34,12 @@ Getting Setup file from Repository,
 
         docker stack deploy -c tomcat-stack.yml tomcat
 
+# Further tomcat customization
+* server.xml
+    * can be further customize the Tomcat server
+    * During container start-up the server.xml will be copy inside the containter
+* pre-execute.sh
+    * During container start-up, this script will be execute before starting Tomcat.
+    * Directory /opt/data/tomcat/run is map to the container /man/run directory.
+    * pre-execute.sh can be modify to execute the program in /opt/data/tomcat/run
+
