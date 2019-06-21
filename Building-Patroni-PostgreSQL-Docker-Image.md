@@ -23,23 +23,16 @@
         docker images
 
 ## Push the image to hub.docker.com
-* Provide a Tag for the image,
+* Provide a Tag for the image and push the image to your Docker Hub account,
 
         docker tag <image-id> your-hub-username/you-new-image-name:relese-tag
-
-    * example:
-
-            docker tag 123 khgoh/patroni-pg10:latest
-
-* Push your image to your Docker Hub account
-
         docker push your-hub-username/you-new-image-name:relese-tag
 
     * example:
 
+            docker tag 123 khgoh/patroni-pg10:latest
             docker push khgoh/patroni-pg10:latest
-
-
+ 
 * Once this is done, your image will be at hub.docker.com public registry.
 
 ## Saving/Restore the image
