@@ -42,3 +42,9 @@
 
        docker images
        docker images rm <dockar-images-id>
+
+* Scale up/down number of container service
+
+       docker service scale <Service-ID or Name>=<number of container instance>
+       E.g. 
+         docker service scale abc=4
