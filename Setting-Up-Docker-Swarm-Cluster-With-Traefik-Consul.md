@@ -18,27 +18,18 @@ Getting Setup file from Repository,
         git clone Justio-Cluster-Server
         cd Justio-Cluster-Server/Dockerswarm.rock
 
-# Setup Traefik-Consul
-1. Modify the setting and execute the script to export the setting
- 
-        nano config-traefik.sh
-        . config-traefik.sh
+The Setup will auto deploy Docker service listed below,
 
-2. Deploy the traefik-consul
+* Traefik-Consul
+* Portainer
+* Swarmpit
+* PgAdmin 4
 
-        docker stack deploy -c traefik.yml traefik-consul
+# Setup The System
+* Go in the directory having the server name 
+* Execute the script to start and stop the service
 
-    Source: [Traefik Proxy with HTTPS](https://dockerswarm.rocks/traefik/)
+        ./traefik-start.sh
+        ./traefik-stop.sh
 
-# Setup Portainer Docker Manager UI
- 
-1. Modify the setting and execute the script to export the setting
- 
-        nano config-portainer.sh
-        . config-portainer.sh
-
-2. Deploy the Portainer
-
-        docker stack deploy -c portainer.yml portainer
-
-    Source: [Portainer web user interface for your Docker Swarm cluster](https://dockerswarm.rocks/portainer/) 
+* If you want to create the setup for different server name, copy one of the server directory and edit the config-* file accordingly
