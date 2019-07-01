@@ -86,9 +86,9 @@ VPS Requirement
 
 5. Start the MDS
 
-               docker run -d --net=host --name ceph-mds --restart always --pid=host  \
-               -v /var/lib/ceph/:/var/lib/ceph/ -v /etc/ceph:/etc/ceph -e CEPHFS_CREATE=1 \
-               -e CEPHFS_DATA_POOL_PG=100 -e CEPHFS_METADATA_POOL_PG=100 ceph/daemon mds
+           docker run -d --net=host --name ceph-mds --restart always --pid=host  \
+           -v /var/lib/ceph/:/var/lib/ceph/ -v /etc/ceph:/etc/ceph -e CEPHFS_CREATE=1 \
+           -e CEPHFS_DATA_POOL_PG=100 -e CEPHFS_METADATA_POOL_PG=100 ceph/daemon mds
 
 6. Other Setting (for server hosting OSD node)
 
