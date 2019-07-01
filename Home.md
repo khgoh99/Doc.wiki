@@ -14,9 +14,9 @@
 
 # Other
 * [Docker Common Used Command](https://github.com/khgoh99/Doc/wiki/Docker-Common-Used-Command)
+* [Setting Up A Ceph Cluster with Docker](https://github.com/khgoh99/Doc/wiki/Setting-Up-A-Ceph-Cluster-with-Docker)
 
-# Still Under Testing and Development
-* [Ceph Docker Swarm Cluster on Cloud VM Setup](https://github.com/khgoh99/Doc/wiki/Ceph-Docker-Swarm-Cluster-on-Cloud-VM-Setup)
+
 
 
 
