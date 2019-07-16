@@ -6,7 +6,11 @@ Login into the VPS and
         sudo su
 
 to go into root user.
- 
+
+Set the local time zone
+
+        timedatectl set-timezone Asia/Kuala_Lumpur
+
 Set the server hostname using command
 
         hostnamectl set-hostname <hostname>
