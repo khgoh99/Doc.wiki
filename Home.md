@@ -15,7 +15,7 @@
 # Other
 * [Docker Common Used Command](https://github.com/khgoh99/Doc/wiki/Docker-Common-Used-Command)
 * [Setting Up A Ceph Cluster with Docker](https://github.com/khgoh99/Doc/wiki/Setting-Up-A-Ceph-Cluster-with-Docker)
-
+* [Adding Swap File in Ubuntu 18.04](https://github.com/khgoh99/Doc/wiki/Adding-Swap-File-in-Ubuntu-18.04)
 
 
 
