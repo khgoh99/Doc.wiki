@@ -1,4 +1,4 @@
-Checkin and varifying
+Checking and verifying
 ```
 swapon --show
 free -h
@@ -14,18 +14,18 @@ mkswap /swapfile
 swapon /swapfile
 ```
 
-Make Swap File Permenent
+Make Swap File Permanent
 ```
 echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab
 ```
 
-Tweak Swap Fill setting
+Tweak Swap File setting
 ```
 sysctl vm.swappiness=10
 sysctl vm.vfs_cache_pressure=50
 ```
 
-Make if permenent
+Make the tweak permanent
 ```
 echo 'vm.swappiness=10' | tee -a /etc/sysctl.conf
 echo 'vm.vfs_cache_pressure=50' | tee -a /etc/sysctl.conf
