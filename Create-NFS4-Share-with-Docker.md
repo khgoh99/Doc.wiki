@@ -72,3 +72,4 @@ echo 'server:/data  /mnt  nfs4  auto,nofail,noatime,nolock,intr,tcp,actimeo=1800
 
 # Further info
 [How To Set Up an NFS Mount on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-18-04)
+[NFS4 Howto](https://help.ubuntu.com/community/NFSv4Howto)
