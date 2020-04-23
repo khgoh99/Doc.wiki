@@ -1,6 +1,6 @@
 This setup does not provide encryption and security. only suitable to internal lan NFS sharing
 
-# Create docker-compose.yml file with,
+# Create docker-compose.yml file
 
 ```
 # docker-compose.yml
@@ -65,5 +65,10 @@ apt install -y nfs-common
 ```
 mount.nfs4 nfs_server:/data /mnt
 ```
+* Making the mount permanent
+```
+echo 'server:/data  /mnt  nfs4  auto,nofail,noatime,nolock,intr,tcp,actimeo=1800 0 0' | tee -a /etc/fstab
+```
+
 # Further info
 [How To Set Up an NFS Mount on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-up-an-nfs-mount-on-ubuntu-18-04)
