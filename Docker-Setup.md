@@ -54,6 +54,6 @@ With the proper hostname, docker will list all the node with their hostname
 ## Setup NFS4 Client
 
 ```
-    sudo apt update
-    sudo apt install nfs-common
+    apt-get update
+    apt-get install nfs-common
 ```
