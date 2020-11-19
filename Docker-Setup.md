@@ -57,3 +57,30 @@ With the proper hostname, docker will list all the node with their hostname
     apt-get update
     apt-get install nfs-common
 ```
+## Add Swap space
+
+```
+    fallocate -l 4G /swapfile
+    chmod 600 /swapfile
+    mkswap /swapfile
+    swapon /swapfile
+    echo '/swapfile none swap sw 0 0' | tee -a /etc/fstab
+    swapon --show
+```
+
+### Swap space tuning
+* Set swappiness closer to 0
+```
+    sysctl vm.swappiness=10
+    cat /proc/sys/vm/swappiness
+    echo 'vm.swappiness=10' | tee -a /etc/sysctl.conf 
+```
+* Adjusting the Cache Pressure Setting
+```
+    sysctl vm.vfs_cache_pressure=50
+    cat /proc/sys/vm/vfs_cache_pressure
+    echo 'vm.vfs_cache_pressure=50' | tee -a /etc/sysctl.conf
+```
+
+
+
