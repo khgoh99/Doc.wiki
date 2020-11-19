@@ -51,3 +51,9 @@ With the proper hostname, docker will list all the node with their hostname
 
     copy the joining command/token provided, and execute it on the Docker node/server wishing to join.
 
+## Setup NFS4 Client
+
+```
+    sudo apt update
+    sudo apt install nfs-common
+```
