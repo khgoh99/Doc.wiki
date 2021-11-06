@@ -32,7 +32,7 @@ With the proper hostname, docker will list all the node with their hostname
             docker swarm init
     - Using the VM Public IP address as advertise address. The IP address must be static to prevent the lost of connectivity between the Docker node.
 
-            docker swarm init --advertise-addr <Public IP Address> 
+            docker swarm init --advertise-addr <VPC/Private IP Address> 
 
         - Please make sure port below is not blocked by firewall, since Docker traffic will be going through internet public network.
                 
