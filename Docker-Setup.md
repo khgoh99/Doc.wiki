@@ -39,6 +39,11 @@ With the proper hostname, docker will list all the node with their hostname
 
             docker swarm init --advertise-addr <VPC/Private IP Address> 
 
+        - To get the list of linux server ip address (while in the console), can use command listed below,
+
+                ifconfig
+                ip addr
+
         - Please make sure port below is not blocked by firewall, since Docker traffic will be going through internet public network.
                 
                 TCP Port 2376 : For secure Docker client communication.
