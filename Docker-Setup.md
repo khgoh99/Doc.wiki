@@ -24,6 +24,11 @@ With the proper hostname, docker will list all the node with their hostname
         chmod +x docker-install.sh &&\
         ./docker-install.sh
 
+* or install with script by docker
+
+        curl -fsSL https://get.docker.com -o get-docker.sh
+        sudo sh get-docker.sh
+
 2.  For Docker swarm mode, install the docker to the other server.
 
 3.  Initialize the docker swarm mode on Server1
